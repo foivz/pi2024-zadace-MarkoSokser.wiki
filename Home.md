@@ -7,8 +7,23 @@
 
 # 1.Uvod 
 
-## 1.1Svrha
- 
+## 1.1 Svrha
+Ovaj dokument opisuje ideju za kreiranjem inovativne aplikacije za osobnu telemedicinu pod nazivom "MyDoc". Aplikacija je primarno namjenjena studentima i ona im omogućuje pregled dostupnih liječnika opće prakse te mogućnost pregleda kroz nekoliko klikova miša eliminirajući redove čekanja i nepotrebni stres.  
+_______
+Ciljanja publika: 
+* studneti 
+* liječnici 
+* osiguravajuće kuće 
+______
+Korisnici dokumenta: 
+* programeri koji će razviti aplikaciju 
+* grafički dizajneri koji će dizajnirati izgled aplikacije 
+* menađeri proizvoda koji trebaju razumijeti kontekst i funkcionalnost aplikacije 
+* invenstitori koji će temeljem dokumenta procijeniti hoće li uložiti u njen razvoj 
+*studenti koji će koristiti aplikaciju 
+* liječnici koji će biti dostupni na aplikaciji 
+* vlasnici osiguravajućih tvrtki 
+
 ## 1.2 Opseg 
 ## 1.3 Definicije,akrinomi i skraćenice 
 ## 1.4 Reference 
