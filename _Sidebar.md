@@ -1,10 +1,10 @@
 # Sadržaj
-## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git.#uvod)
-- [Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
-- [Opseg](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
-- [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
-- [Reference ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
-- [Struktura dokumenta](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki#uvod)
+- [1.1 Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+- [1.2 Opseg](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+- [1.3 Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+- [1.4 Reference ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+- [1.5 Struktura dokumenta](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 
 ## [Općeniti opis](https://github.com/org/tim/wiki#projektni-tim)
 - [Perspetkiva proizvoda ](https://github.com/org/tim/wiki#naručitelj)
