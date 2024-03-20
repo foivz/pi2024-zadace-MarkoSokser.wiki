@@ -165,11 +165,33 @@ Budući korisnici softverskog rješenja MyDoc očekuju od softvera sljedeće mog
 * Upućivanje na specijalističke preglede
 * Komunikacija s liječnicima
 * Odabir pogodnih paketa sa određenim popustima 
-
-
-
+* Dostupnost svih informacija na hrvatskom i engleskom jeziku 
+* Mogućnost odabira edukativnog sadržaja o zdravlju i prevenciji bolesti 
 _____
 ## 2.3 Karakteristike korisnika
+Aplikacija "MyDoc" ima sljedeće grupe/uloge korisnika: 
+
+#### Studenti: 
+* Studenti koji su redoviti studenti na fakultetu, imaju osnovne računalne vještine i koji će koristiti aplikaciju za zakazivanje termina, pregled rezultata i nalaza, te komunikaciju s liječnicima. 
+* Učestalost korištenja aplikacije bi bila prema potrebama, ali se očekuje da će ju student koristiti barem jednom mjesečno. 
+* Studenti će imati dozvolu da pregledavaju sve svoje podatke. 
+
+#### Liječnici opće prakse 
+* Ovlašteni zdravstveni djelatnici, imaju visoku razinu računalne pismenosti, koristit će aplikaciju za pregled studenata, zakazivanje termina, prepisivanje uputnica, te komunikaciju sa studentima. 
+* Korištenje aplikacije bi trebalo biti dnevno. 
+* Liječnicima će biti dozvoljeno pregledavati u ažurirati podatke o studentima, te korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
+
+#### Specijalisti
+* Ovlašteni zdravstveni djelatinici u specifičnoj oblasti medicine, imaju visoku razinu računalne pismenosti. 
+* Koristit će aplikaciju za pregled studenata, provođenje telemedicinskih pregleda, te za komunikaciju sa studentima. 
+* Specijalisti će aplikaciju korsitit prema potrebi. 
+* Imat će dozvolu pregledavati podatke o studentima, te za korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
+
+#### Administratori 
+* IT stručnjaci zaduženi za održavanje aplikacije, imaju jako visoku razinu računalne pismenosti i poznavanja sustava. 
+* Koristit će aplikaciju za upravljanje korisničkim računima, održavanje sustava i dodavanje novih funkcija. 
+* Administratori će aplikaciju koristiti po potrebi. 
+* Administratori će imati potpunu kontrolu nad cijelom aplikacijom. 
 _____ 
 ## 2.4 Ograničenja 
 _____
