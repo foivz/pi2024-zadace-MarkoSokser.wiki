@@ -1,6 +1,6 @@
 # Sadržaj
 ## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki#uvod)
-- [1.1 Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+- 1.1 [ Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 - [1.2 Opseg](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 - [1.3 Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 - [1.4 Reference ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
