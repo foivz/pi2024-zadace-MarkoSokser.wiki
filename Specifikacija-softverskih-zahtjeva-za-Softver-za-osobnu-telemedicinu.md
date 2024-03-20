@@ -13,12 +13,12 @@ Ovaj dokument opisuje ideju za kreiranjem inovativne aplikacije za osobnu teleme
 Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998
 Recommended Practice for Software Requirements Specifications
 _______
-Ciljanja publika: 
+### Ciljanja publika: 
 * studenti 
 * liječnici 
 * osiguravajuće kuće 
 ______
-Korisnici dokumenta: 
+### Korisnici dokumenta: 
 * programeri koji će razviti aplikaciju 
 * grafički dizajneri koji će dizajnirati izgled aplikacije 
 * menadžeri proizvoda koji trebaju razumjeti kontekst i funkcionalnost aplikacije 
@@ -47,7 +47,7 @@ ______
 Aplikacija "MyDoc" je potpuno novo i inovativno softversko rješenje. 
 ______ 
 ### Funkcionalnosti: 
-#### Softver će raditi: 
+### Softver će raditi: 
 1. Korisničko sučelje: omogućuje korisnicima jednostavan pristup aplikaciji, dostupnim uslugama i paketima
 2. Registracija : omogućena registracija putem korisničkog imena i lozinke i potvrdu prijave kako bi se provjerili uneseni podaci 
 3. Prijava:  na temelju podataka za registraciju vrši se prijava u aplikaciju i ulazak u sustav 
@@ -62,14 +62,14 @@ ______
 12. Testiranje: testirati funkcionalnost aplikacije koristeći razne testere, beta verziju aplikacije, kako bi se osiguralo da sve komponente aplikacije rade ispravno
 13. Korisnička podrška: osmisliti sustav korisničke podrške koji će odgovarati na pitanja korisnika ili će se baviti rješavanjem problema nastalih unutar same aplikacije.
 ________
-#### Softver neće raditi: 
+### Softver neće raditi: 
 1. Dijagnoza i liječenje složenih bolesti: aplikacija nije dizajnirana za dijagnosticiranje ili liječenje složenih bolesti, za to se korisniku preporučuje da se obrati svom liječniku opće prakse. 
 2. Fizički pregled: aplikacija ne može nadomjestiti  fizičke preglede kod liječnika u svim mogućim scenarijima i slučajevima. 
 3. Izdavanje recepata: prema zakonskim regulativama, recepte za lijekove može izdavati samo ovlašteni liječnik prilikom obavljenog fizičkog pregleda. 
 4. Pružanje psihološke skrbi: usluge unutar aplikacije nisu orijentirane na pružanje psihološke skrbi, korisnicima koji se suočavaju s takvim problemima se preporučuje da se obrate psihologu ili psihijatru. 
 5. Savršenstvo: cilj aplikacije je da bude što korisnija i funkcionalnija, ali ne postoji savršeno programsko rješenje, zbog toga postoji mogućnost da se u aplikaciji pojave greške ili smetnje kao i da ne odgovori na sve potrebe i zahtjeve korisnika. 
 ______
-#### Dobrobiti i unaprijeđenja : 
+### Dobrobiti i unaprijeđenja : 
 Za studente: poboljšani pristup zdravstvenoj skrbi, ušteda vremena i novca, rano otkrivanje i prevencija bolesti, poboljšanja edukacija o zdravlju. 
 
 Za zdravstveni sustav: smanjenje opterećenja preusmjeravanjem pacijenata koji nemaju hitnih problema, poboljšana efikasnost optimizacijom vremena liječnika i resursa, poboljšanja dostupnost zdravstvene skrbi u ruralnim područjima. 
@@ -78,7 +78,7 @@ Za osiguravajuća društva: smanjenje troškova zbog ranijih dijagnoza i bržih 
 ______
 
 ## 1.3 Definicije, akronimi i skraćenice 
-#### Definicije:
+### Definicije:
 1. Aplikacija "MyDoc": Softversko rješenje koje studentima nudi telemedicinske preglede, upućivanje na specijalističke preglede, mobilno vađenje krvi, pregledavanje rezultata pregleda i nalaza te ispis pregleda.
 2. Telemedicina: Pružanje zdravstvenih usluga na daljinu, koristeći telekomunikacijske tehnologije.
 3. Student: Osoba koja je upisana na fakultet u Republici Hrvatskoj.
@@ -104,7 +104,7 @@ Evo nekoliko dodatnih primjera pojmova, akronima i skraćenica koje bi se mogle 
 22. Upotrebljivost: Mjera koliko je lako koristiti aplikaciju i kako dobro odgovara potrebama korisnika.
 23. Dostupnost: Mjera u kojoj je aplikacija dostupna i funkcionira kako je predviđeno.
 ______
-#### Akronimi i skraćenice: 
+### Akronimi i skraćenice: 
 1. SRS: Software Requirements Specification (Specifikacija softverskih zahtjeva)
 2. URL: Uniform Resource Locator (Univerzalni identifikator resursa)
 3. API: Application Programming Interface (Sučelje za programiranje aplikacija)
@@ -130,17 +130,18 @@ ______
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 2. Dokument opisa problemske domene
+
 ## 1.5 Struktura dokumenta 
 
 # 2.Općeniti Opis
 ## 2.1 Perspektiva proizvoda 
-#### Kontekst i povezani sustavi
+### Kontekst i povezani sustavi
 Aplikacija "MyDoc" je samostalno softversko rješenje koje ne zahtijeva integraciju s drugim sustavima za funkcioniranje, no može se integrirati s postojećim sustavima u budućnosti, kao što su: 
 * Sustav elektronskih zdravstvenih kartoteka (EHR): studentima bi bilo omogućeno pregledavanje svog zdravstvenog kartona u aplikaciji, pregled dodavanja i ažuriranja podataka o njihovom zdravlju te primanje rezultata laboratorijskih  pregleda i nalaza. 
 
 * Sustav za upravljanje fakultetima: omogućilo bi se korištenje studentskih iskaznica za autentifikaciju.
 
-#### Vanjski sustavi i softveri  
+### Vanjski sustavi i softveri  
 Aplikacija bi koristila sljedeće sustave i softver: 
 * Baza podataka (DMBS): u koju će se pohranjivati svi podaci o studentima, liječnicima, pregledima i rezultatima. 
 
@@ -148,7 +149,7 @@ Aplikacija bi koristila sljedeće sustave i softver:
 
 * Web servisi i API-ji: prilikom slanja i primanja podataka i za integraciju s vanjskim sustavima.
 
-#### Sučelje s hardverom i komunikacijskim tehnologijama 
+### Sučelje s hardverom i komunikacijskim tehnologijama 
 Aplikacija "MyDoc" koristit će: 
 
 * Internet: aplikacija će se koristiti internetom za komunikaciji i za slanje i primanje podataka 
@@ -171,23 +172,23 @@ _____
 ## 2.3 Karakteristike korisnika
 Aplikacija "MyDoc" ima sljedeće grupe/uloge korisnika: 
 
-#### Studenti: 
+### Studenti: 
 * Studenti koji su redoviti studenti na fakultetu, imaju osnovne računalne vještine i koji će koristiti aplikaciju za zakazivanje termina, pregled rezultata i nalaza, te komunikaciju s liječnicima. 
 * Učestalost korištenja aplikacije bi bila prema potrebama, ali se očekuje da će ju student koristiti barem jednom mjesečno. 
 * Studenti će imati dozvolu da pregledavaju sve svoje podatke. 
 
-#### Liječnici opće prakse 
+### Liječnici opće prakse 
 * Ovlašteni zdravstveni djelatnici, imaju visoku razinu računalne pismenosti, koristit će aplikaciju za pregled studenata, zakazivanje termina, prepisivanje uputnica, te komunikaciju sa studentima. 
 * Korištenje aplikacije bi trebalo biti dnevno. 
 * Liječnicima će biti dozvoljeno pregledavati u ažurirati podatke o studentima, te korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
 
-#### Specijalisti
+### Specijalisti
 * Ovlašteni zdravstveni djelatnici u specifičnoj oblasti medicine, imaju visoku razinu računalne pismenosti. 
 * Koristit će aplikaciju za pregled studenata, provođenje telemedicinskih pregleda, te za komunikaciju sa studentima. 
 * Specijalisti će aplikaciju koristit prema potrebi. 
 * Imat će dozvolu pregledavati podatke o studentima, te za korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
 
-#### Administratori 
+### Administratori 
 * IT stručnjaci zaduženi za održavanje aplikacije, imaju jako visoku razinu računalne pismenosti i poznavanja sustava. 
 * Koristit će aplikaciju za upravljanje korisničkim računima, održavanje sustava i dodavanje novih funkcija. 
 * Administratori će aplikaciju koristiti po potrebi. 
