@@ -8,21 +8,21 @@
 # 1.Uvod 
 
 ## 1.1 Svrha
-Ovaj dokument opisuje ideju za kreiranjem inovativne aplikacije za osobnu telemedicinu pod nazivom "MyDoc". Aplikacija je primarno namjenjena studentima i ona im omogućuje pregled dostupnih liječnika opće prakse te mogućnost pregleda kroz nekoliko klikova miša eliminirajući redove čekanja i nepotrebni stres.  
+Ovaj dokument opisuje ideju za kreiranjem inovativne aplikacije za osobnu telemedicinu pod nazivom "MyDoc". Aplikacija je primarno namijenjena  studentima i ona im omogućuje pregled dostupnih liječnika opće prakse te mogućnost pregleda kroz nekoliko klikova miša eliminirajući redove čekanja i nepotrebni stres.  
 
 Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998
 Recommended Practice for Software Requirements Specifications
 _______
 Ciljanja publika: 
-* studneti 
+* studenti 
 * liječnici 
 * osiguravajuće kuće 
 ______
 Korisnici dokumenta: 
 * programeri koji će razviti aplikaciju 
 * grafički dizajneri koji će dizajnirati izgled aplikacije 
-* menađeri proizvoda koji trebaju razumijeti kontekst i funkcionalnost aplikacije 
-* invenstitori koji će temeljem dokumenta procijeniti hoće li uložiti u njen razvoj 
+* menadžeri proizvoda koji trebaju razumjeti kontekst i funkcionalnost aplikacije 
+* investitori koji će na temelju dokumenta procijeniti hoće li uložiti u njen razvoj  
 * studenti koji će koristiti aplikaciju 
 * liječnici koji će biti dostupni na aplikaciji 
 * vlasnici osiguravajućih tvrtki 
@@ -31,42 +31,42 @@ _____
 ## 1.2 Opseg 
 
 ### Problemska domena: 
-Primarna briga je dostupnost zdravstvene skrbi za studente. Pomoću aplikacije "MyDoc" namjeravaju se riješiti problemi s kojima se studenti suoćavanju u pristupu zdravstvenoj zaštiti. 
-Neki od tih problema su dugo vrijeme čekanja gdje čekanja na termin kod lječnika može trajati tjednima što je jako problematično za studente pogotovo ako se suočavaju sa naglim zdravstvenim problemima. 
+Primarna briga je dostupnost zdravstvene skrbi za studente. Pomoću aplikacije "MyDoc" namjeravaju se riješiti problemi s kojima se studenti suočavanju u pristupu zdravstvenoj zaštiti. 
+Neki od tih problema su dugo vrijeme čekanja gdje čekanja na termin kod liječnika može trajati tjednima što je jako problematično za studente pogotovo ako se suočavaju s naglim zdravstvenim problemima. 
 Udaljenost od liječnika također predstavlja problem za studente, zbog udaljenosti od svog mjesta prebivališta studenti rijetko imaju mogućnost pristupa svom liječniku opće prakse, što im uvelike otežava praćenje njihovog zdravstvenog stanja. 
 Česta pojava je oklijevanje da se traži pomoć, studenti zbog velike količine obaveza često zanemaruju svoje vlastito zdravlje i uz ostale probleme često dolaze točke gdje zanemaruju svoje zdravlje. 
 _____
 ### Kontekst: 
-Aplikacija je dizajnirana na način koji će studentima pružiti jednostavnu, praktičnu, brzu i pristupačnu zdravstvenu zaštitu. Dostupna je svim studentima, bez obzira na odabir fakulteta, godinu studiranja ili status studenske iskaznice.
-Okruženje aplikacije je pretežito virtualno i eliminira potrebu za fizičim posjetima ambulantama i klinikama, osim u specifičnim slučajevima koji to zahtjevaju. Dostupna je na mobilnim platformama (Andorid, iOS) i desktopu. 
+Aplikacija je dizajnirana na način koji će studentima pružiti jednostavnu, praktičnu, brzu i pristupačnu zdravstvenu zaštitu. Dostupna je svim studentima, bez obzira na odabir fakulteta, godinu studiranja ili status studentske iskaznice.
+Okruženje aplikacije je pretežito virtualno i eliminira potrebu za fizičkim posjetima ambulantama i klinikama, osim u specifičnim slučajevima koji to zahtijevaju. Dostupna je na mobilnim platformama (Android, iOS) i desktopu. 
 ______
-### Naziv softverskog riješenja: 
+### Naziv softverskog rješenja: 
 Aplikacija "MyDoc", verzija 1.1 
 ______ 
-### Vrsta riješenja: 
-Aplikacija "MyDoc" je potpunovo novo i inovativno softversko riješenje. 
+### Vrsta rješenja: 
+Aplikacija "MyDoc" je potpuno novo i inovativno softversko rješenje. 
 ______ 
 ### Funkcionalnosti: 
 #### Softver će raditi: 
 1. Korisničko sučelje: omogućuje korisnicima jednostavan pristup aplikaciji, dostupnim uslugama i paketima
 2. Registracija : omogućena registracija putem korisničkog imena i lozinke i potvrdu prijave kako bi se provjerili uneseni podaci 
-3. Prijava: temeljem podataka za registraciju vrši se prijava u aplikaciju i ulazak u sustav 
+3. Prijava:  na temelju podataka za registraciju vrši se prijava u aplikaciju i ulazak u sustav 
 4. Odabir paketa usluga: potreban pregled svih dostupnih usluga i paketa i njihov odabir prema želji
-5. Zakazivanje konzultacija ili pregleda: potrebno omogućiti korisnicima zakazivanje konzultacija ili pregleda s lječnicima, uz sve potrebne informacije oko termina i dostupnih lječnika
+5. Zakazivanje konzultacija ili pregleda: potrebno omogućiti korisnicima zakazivanje konzultacija ili pregleda s liječnicima, uz sve potrebne informacije oko termina i dostupnih liječnika
 6. Praćenje zdravstvenog stanja pacijenta: potrebno omogućiti korisnicima praćenje njihovog zdravstvenog stanja, uz prikaz napredovanja ili poboljšanja tog stanja
 7. Praćenje usluga ili paketa: implementirati mogućnost praćenja odabranih paketa, njihovih beneficija kao i vremena trajanja paketa i obavještavanje o njihovom isteku
-8. Integracija mogućnosti sastanaka preko video konferencija: omogućiti neku platformu poput Zoom-a za konzultacije preko video poziva
+8. Integracija mogućnosti sastanaka preko video konferencija: omogućiti neku platformu poput Zooma za konzultacije preko video poziva
 9. Administracija korisničkih računa: osigurati administratorima upravljanje i pristup korisničkih podataka, dostupnih paketa, popusta i usluga.
-10. Generiranje izvještaja: osigurati staranje izvještaja na temelju kojih se prate preformanse i trenodvi usluga i paketa
+10. Generiranje izvještaja: osigurati staranje izvještaja na temelju kojih se prate performanse i trendovi usluga i paketa
 11. Sigurnost podataka: Potrebno osigurati visoke standarde sigurnosti kako bi se zaštitili osobni podaci korisnika, transakcije i medicinske informacije
 12. Testiranje: testirati funkcionalnost aplikacije koristeći razne testere, beta verziju aplikacije, kako bi se osiguralo da sve komponente aplikacije rade ispravno
-13. Korisnička podrška: osmisliti sustav korisničke podrške koji će odgovarati na pitanja korisnika ili će se baviti riješavanjem problema nastalih unutar same aplikacije.
+13. Korisnička podrška: osmisliti sustav korisničke podrške koji će odgovarati na pitanja korisnika ili će se baviti rješavanjem problema nastalih unutar same aplikacije.
 ________
 #### Softver neće raditi: 
-1. Dijagnoza i liječenje složenih bolesti: aplikacija nije dizajnirana za dijagnosticiranje ili liječenje složenih bolesti, za to se korisniku preporuča da se obrati svom liječniku opće prakse. 
-2. Fizički pregled: aplikacija ne može nadomijestiti fizičke preglede kod liječnika u svim mogućim scenarijima i slučajevima. 
+1. Dijagnoza i liječenje složenih bolesti: aplikacija nije dizajnirana za dijagnosticiranje ili liječenje složenih bolesti, za to se korisniku preporučuje da se obrati svom liječniku opće prakse. 
+2. Fizički pregled: aplikacija ne može nadomjestiti  fizičke preglede kod liječnika u svim mogućim scenarijima i slučajevima. 
 3. Izdavanje recepata: prema zakonskim regulativama, recepte za lijekove može izdavati samo ovlašteni liječnik prilikom obavljenog fizičkog pregleda. 
-4. Pružanje psihološke skrbi: usluge unutar aplikacije nisu orijentirane na pružanje psihološke skrbi, korisicima koji se suoćavaju sa takvim problemima se preporuča da se obrate psihologu ili psihijatru. 
+4. Pružanje psihološke skrbi: usluge unutar aplikacije nisu orijentirane na pružanje psihološke skrbi, korisnicima koji se suočavaju s takvim problemima se preporučuje da se obrate psihologu ili psihijatru. 
 5. Savršenstvo: cilj aplikacije je da bude što korisnija i funkcionalnija, ali ne postoji savršeno programsko rješenje, zbog toga postoji mogućnost da se u aplikaciji pojave greške ili smetnje kao i da ne odgovori na sve potrebe i zahtjeve korisnika. 
 ______
 #### Dobrobiti i unaprijeđenja : 
@@ -77,7 +77,7 @@ Za zdravstveni sustav: smanjenje opterećenja preusmjeravanjem pacijenata koji n
 Za osiguravajuća društva: smanjenje troškova zbog ranijih dijagnoza i bržih prevencija bolesti, poboljšana kontrola troškovima zbog praćenja korištenja usluge putem aplikacije, poboljšano zadovoljstvo klijenata pružanjem brže i efikasnije usluge.
 ______
 
-## 1.3 Definicije,akrinomi i skraćenice 
+## 1.3 Definicije, akronimi i skraćenice 
 #### Definicije:
 1. Aplikacija "MyDoc": Softversko rješenje koje studentima nudi telemedicinske preglede, upućivanje na specijalističke preglede, mobilno vađenje krvi, pregledavanje rezultata pregleda i nalaza te ispis pregleda.
 2. Telemedicina: Pružanje zdravstvenih usluga na daljinu, koristeći telekomunikacijske tehnologije.
@@ -104,7 +104,7 @@ Evo nekoliko dodatnih primjera pojmova, akronima i skraćenica koje bi se mogle 
 22. Upotrebljivost: Mjera koliko je lako koristiti aplikaciju i kako dobro odgovara potrebama korisnika.
 23. Dostupnost: Mjera u kojoj je aplikacija dostupna i funkcionira kako je predviđeno.
 ______
-#### Akrinomi i skraćenice: 
+#### Akronimi i skraćenice: 
 1. SRS: Software Requirements Specification (Specifikacija softverskih zahtjeva)
 2. URL: Uniform Resource Locator (Univerzalni identifikator resursa)
 3. API: Application Programming Interface (Sučelje za programiranje aplikacija)
@@ -135,14 +135,14 @@ ______
 # 2.Općeniti Opis
 ## 2.1 Perspektiva proizvoda 
 #### Kontekst i povezani sustavi
-Aplikacija "MyDoc" je samostalno softversko rješenje koje ne zahtjeva integraciju s drugim sustavima za funkcioniranje, no može se integrirati s postojećim sustavima u budućnosti, kao što su: 
-* Sustav elektronskih zdravstvenih kartoteka (EHR): studentima bi bilo omogućeno pregledavanje svog zdravstvenog kartona u aplikaciji, pregled dodavanja i ažuriranja podataka o njihovom zdravlju te primanje rezultata laboratoriskih pregleda i nalaza. 
+Aplikacija "MyDoc" je samostalno softversko rješenje koje ne zahtijeva integraciju s drugim sustavima za funkcioniranje, no može se integrirati s postojećim sustavima u budućnosti, kao što su: 
+* Sustav elektronskih zdravstvenih kartoteka (EHR): studentima bi bilo omogućeno pregledavanje svog zdravstvenog kartona u aplikaciji, pregled dodavanja i ažuriranja podataka o njihovom zdravlju te primanje rezultata laboratorijskih  pregleda i nalaza. 
 
-* Sustav za upravljanje fakultetima: omogućilo bi se korištenje studenskih iskaznica za autentifikaciju.
+* Sustav za upravljanje fakultetima: omogućilo bi se korištenje studentskih iskaznica za autentifikaciju.
 
 #### Vanjski sustavi i softveri  
 Aplikacija bi koristila sljedeće sustave i softver: 
-* Baza podataka (DMBS): u koju će se pohranjivati svi podaci o studentima, lječnicima, pregledima i rezultatima. 
+* Baza podataka (DMBS): u koju će se pohranjivati svi podaci o studentima, liječnicima, pregledima i rezultatima. 
 
 * Operativni sustav (OS): aplikacija će biti dostupna na Android, iOS platformama kao i na Windows računalima
 
@@ -164,7 +164,7 @@ Budući korisnici softverskog rješenja MyDoc očekuju od softvera sljedeće mog
 * Pregled rezultata i nalaza
 * Upućivanje na specijalističke preglede
 * Komunikacija s liječnicima
-* Odabir pogodnih paketa sa određenim popustima 
+* Odabir pogodnih paketa s određenim popustima 
 * Dostupnost svih informacija na hrvatskom i engleskom jeziku 
 * Mogućnost odabira edukativnog sadržaja o zdravlju i prevenciji bolesti 
 _____
@@ -182,9 +182,9 @@ Aplikacija "MyDoc" ima sljedeće grupe/uloge korisnika:
 * Liječnicima će biti dozvoljeno pregledavati u ažurirati podatke o studentima, te korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
 
 #### Specijalisti
-* Ovlašteni zdravstveni djelatinici u specifičnoj oblasti medicine, imaju visoku razinu računalne pismenosti. 
+* Ovlašteni zdravstveni djelatnici u specifičnoj oblasti medicine, imaju visoku razinu računalne pismenosti. 
 * Koristit će aplikaciju za pregled studenata, provođenje telemedicinskih pregleda, te za komunikaciju sa studentima. 
-* Specijalisti će aplikaciju korsitit prema potrebi. 
+* Specijalisti će aplikaciju koristit prema potrebi. 
 * Imat će dozvolu pregledavati podatke o studentima, te za korištenje funkcija aplikacije relevantnih za njihovu ulogu. 
 
 #### Administratori 
@@ -196,7 +196,7 @@ _____
 ## 2.4 Ograničenja 
 Razvoj aplikacije "MyDoc" ograničen je sljedećim aspektima: 
 ### Zakonski i korporativni propisi i regulative:
-* aplikacija mora biti u skladu sa GDPR propisima o zaštiti privatnosti podataka 
+* aplikacija mora biti u skladu s GDPR propisima o zaštiti privatnosti podataka 
 * aplikacija mora biti u skladu s internim propisima fakulteta 
 * aplikacija mora sadržavati sigurnosne metode autentifikacije i autorizacije 
 
@@ -206,7 +206,7 @@ Razvoj aplikacije "MyDoc" ograničen je sljedećim aspektima:
 
 ### Potreba za prilagodbom drugim sustavima:
 * aplikacija mora imati mogućnost integracije s postojećim sustavima fakulteta poput sustava za upravljanje studentima 
-* aplikacija mora imati mogućnost integriranja s elektoničkim sustavom zdravstvenog kartona 
+* aplikacija mora imati mogućnost integriranja s elektroničkim sustavom zdravstvenog kartona 
 
 ### Sigurnosna kritičnost aplikacije:
 * aplikacija mora obrađivati osjetljive podatke o zdravlju studenata 
@@ -221,13 +221,13 @@ Postoji mogućnost promjene GDPR propisa o zaštiti privatnosti podataka koja bi
 Također postoji mogućnost promjene u internim propisima fakulteta koji bi također utjecali na funkcionalnost aplikacije. 
 
 ### Tehnološka ograničenja: 
-Moguće je da hardverska ogranićenja ne budu dovoljna za sve funkcionalnosti aplikacije, kao i da API-ji s kojima se aplikacija integrira bude nedostupan ili promjenjen. 
+Moguće je da hardverska ograničenja ne budu dovoljna za sve funkcionalnosti aplikacije, kao i da API-ji s kojima se aplikacija integrira bude nedostupan ili promijenjen. 
 
 ### Dostupnost resursa: 
 Postoji mogućnost nedostatka resursa poput financija ili ljudi potrebnih za dovršetak i realizaciju aplikacije unutar zadanih okvira i rokova. 
 
 ### Potrebe korisnika: 
-Uvijek postoji mogućnost da se potrebe i želje studenata promjene tokom razvoja aplikacije ili da liječnici ne budu zadovoljni samom funkcionalnošću aplikacije. 
+Uvijek postoji mogućnost da se potrebe i želje studenata promjene tijekom razvoja aplikacije ili da liječnici ne budu zadovoljni samom funkcionalnošću aplikacije. 
 _____
 ## 2.6 Ostalo 
 Nema potrebe za elaboracijom dodatnih aspekata.
