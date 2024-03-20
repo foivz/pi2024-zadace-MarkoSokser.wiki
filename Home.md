@@ -237,4 +237,16 @@ _____
 
 # 4. Nefunkcionalni zahtjevi 
 ## 4.1 Izgled softvera 
-## 4.2 Sigurnost i privatnost 
+
+* NFZ-1 – Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
+* NFZ-2 – Sustav će pratiti formalan/korporativni stil grafičkog sučelja.
+
+## 4.2 Izvođenje softvera i okruženje 
+
+* NFZ-3 – Sustav treba raditi na računalima s instaliranim Windows 8, Windows 10 ili novijim operacijskim sustavom
+
+## 4.3 Sigurnost i privatnost 
+
+* NFZ-8 – Sustav će samo liječnicima omogućiti ažuriranje i promjenu podataka o zdravstvenom stanju studenata 
+
+## 5. Skice zaslona 
