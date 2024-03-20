@@ -247,6 +247,6 @@ _____
 
 ## 4.3 Sigurnost i privatnost 
 
-* NFZ-8 – Sustav će samo liječnicima omogućiti ažuriranje i promjenu podataka o zdravstvenom stanju studenata 
+* NFZ-4 – Sustav će samo liječnicima omogućiti ažuriranje i promjenu podataka o zdravstvenom stanju studenata 
 
 ## 5. Skice zaslona 
