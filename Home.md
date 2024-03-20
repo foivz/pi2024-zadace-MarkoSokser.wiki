@@ -20,11 +20,28 @@ Korisnici dokumenta:
 * grafički dizajneri koji će dizajnirati izgled aplikacije 
 * menađeri proizvoda koji trebaju razumijeti kontekst i funkcionalnost aplikacije 
 * invenstitori koji će temeljem dokumenta procijeniti hoće li uložiti u njen razvoj 
-*studenti koji će koristiti aplikaciju 
+* studenti koji će koristiti aplikaciju 
 * liječnici koji će biti dostupni na aplikaciji 
 * vlasnici osiguravajućih tvrtki 
-
+_ 
 ## 1.2 Opseg 
+Problemska domena: 
+_____
+Kontekst: 
+_ 
+Naziv softverskog riješenja: 
+_ 
+Vrsta riješenja: 
+_ 
+Funkcionalnosti (softver će raditi/ softver neće raditi):
+_ 
+Dobrobiti i unaprijeđenja: 
+_ 
+
+
+
+
+
 ## 1.3 Definicije,akrinomi i skraćenice 
 ## 1.4 Reference 
 ## 1.5 Struktura dokumenta 
