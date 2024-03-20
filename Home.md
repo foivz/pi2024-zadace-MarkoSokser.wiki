@@ -77,11 +77,55 @@ Za zdravstveni sustav: smanjenje opterećenja preusmjeravanjem pacijenata koji n
 Za osiguravajuća društva: smanjenje troškova zbog ranijih dijagnoza i bržih prevencija bolesti, poboljšana kontrola troškovima zbog praćenja korištenja usluge putem aplikacije, poboljšano zadovoljstvo klijenata pružanjem brže i efikasnije usluge.
 ______
 
-
-
-
-
 ## 1.3 Definicije,akrinomi i skraćenice 
+#### Definicije:
+1. Aplikacija "MyDoc": Softversko rješenje koje studentima nudi telemedicinske preglede, upućivanje na specijalističke preglede, mobilno vađenje krvi, pregledavanje rezultata pregleda i nalaza te ispis pregleda.
+2. Telemedicina: Pružanje zdravstvenih usluga na daljinu, koristeći telekomunikacijske tehnologije.
+3. Student: Osoba koja je upisana na fakultet u Republici Hrvatskoj.
+4. Liječnik opće prakse: Liječnik koji pruža primarnu zdravstvenu zaštitu.
+5. Specijalist: Liječnik koji se specijalizirao za određenu oblast medicine.
+6. Mobilno vađenje krvi: Usluga u kojoj medicinsko osoblje dolazi na kućnu adresu studenta i uzima mu uzorak krvi.
+7. Rezultati pregleda i nalazi: Medicinski dokumenti koji sadrže informacije o dijagnozi i liječenju studenta.
+8. Ispis pregleda: Dokument koji studentima služi kao dokaz o obavljenom pregledu.
+Evo nekoliko dodatnih primjera pojmova, akronima i skraćenica koje bi se mogle pojaviti u SRS dokumentu za aplikaciju "MyDoc":
+9. Video poziv: Komunikacija u realnom vremenu između dvije ili više osoba putem videa i zvuka preko interneta.
+10. Elektronička uputnica: Dokument koji liječnik opće prakse izdaje studentima za specijalističke preglede. Može se poslati ili preko aplikacije "MyDoc" ili direktno odabranom specijalistu.
+11. Sigurna razmjena poruka: Postupak slanja sigurnih, enkriptiranih poruka između pacijenata i liječnika unutar aplikacije.
+12. Oblak (cloud): Mreža servera koju se koristi za pohranu podataka i izvršavanje aplikacija online. Ovo omogućava pristup podacima s bilo kojeg uređaja koji ima internetsku vezu.
+13. Zdravstvena povijest: Povijest pacijentovih bolesti, simptoma, dijagnoza i liječenja.
+14. Prijava (Login): Proces kojim se korisnik identificira i dobiva pristup aplikaciji.
+15. Registracija (Signup): Proces stvaranja novog računa u aplikaciji.
+16. Kalendar: Sustav u aplikaciji "MyDoc" koji organizira termine, podsjetnike i zakazane preglede.
+17. Platforma: Računalni sustav (hardware i operativni sustav) na kojem softver radi.
+18. Profil korisnika: Skup osobnih podataka i postavki koje je korisnik unio u aplikaciju
+19. Pretplata: Model plaćanja gdje korisnik plaća određenu mjesečnu ili godišnju naknadu za pristup određenim skupom usluga ili mogućnosti.
+20. Pop-up obavijest: Mali prozor koji se iznenada pojavljuje na zaslonu korisnika kako bi prenio važne informacije.
+21. Vrijeme odziva: Količina vremena potrebnog da sustav reagira na korisnikov zahtjev.
+22. Upotrebljivost: Mjera koliko je lako koristiti aplikaciju i kako dobro odgovara potrebama korisnika.
+23. Dostupnost: Mjera u kojoj je aplikacija dostupna i funkcionira kako je predviđeno.
+______
+#### Akrinomi i skraćenice: 
+1. SRS: Software Requirements Specification (Specifikacija softverskih zahtjeva)
+2. URL: Uniform Resource Locator (Univerzalni identifikator resursa)
+3. API: Application Programming Interface (Sučelje za programiranje aplikacija)
+4. UI: User Interface (Korisničko sučelje)
+5. UX: User Experience (Korisničko iskustvo)
+6. IT: Information Technology (Informacijska tehnologija)
+7. GDPR: General Data Protection Regulation (Opća uredba o zaštiti podataka)
+8. EHR Electronic Health Record (Elektronička zdravstvena dokumentacija)
+9. HIPAA: Health Insurance Portability and Accountability Act (Zakon o prijenosnosti i odgovornosti zdravstvenog osiguranja) 
+10. SMS Short Message Service (Kratke tekstualne poruke)
+11. 2FA Two-Factor Authentication (Dvofaktorska autentikacija)
+12. SSL Secure Sockets Layer (Protokol za sigurnu vezu)
+13. GUI: Graphical User Interface (Grafičko korisničko sučelje)
+14. OS: Operating System (Operativni sustav)
+15. PWA: Progressive Web App (Progresivna web aplikacija)
+16. HTML: Hypertext Markup Language (Programski jezik za označavanje hiperteksta)
+17. HTTP: Hypertext Transfer Protocol (Protokol za prijenos hiperteksta)
+18. SDK - Software Development Kit (Softverski razvojni paket)
+19. CDN - Content Delivery Network (Mreža za isporuku sadržaja)
+20. QA - Quality Assurance (Osiguranje kvalitete)
+
 ## 1.4 Reference 
 ## 1.5 Struktura dokumenta 
 
