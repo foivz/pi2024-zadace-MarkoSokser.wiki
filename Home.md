@@ -134,12 +134,28 @@ ______
 
 # 2.Općeniti Opis
 ## 2.1 Perspektiva proizvoda 
-## 2.2 Funkcije proizvoda
-## 2.3 Karakteristike korisnika 
-## 2.4 Ograničenja 
-## 2.5 Pretpostavke i ovisnosti 
-## 2.6 Ostalo 
+#### Kontekst i povezani sustavi
+Aplikacija "MyDoc" je samostalno softversko rješenje koje ne zahtjeva integraciju s drugim sustavima za funkcioniranje, no može se integrirati s postojećim sustavima u budućnosti, kao što su: 
+* Sustav elektronskih zdravstvenih kartoteka (EHR): studentima bi bilo omogućeno pregledavanje svog zdravstvenog kartona u aplikaciji, pregled dodavanja i ažuriranja podataka o njihovom zdravlju te primanje rezultata laboratoriskih pregleda i nalaza. 
 
+* Sustav za upravljanje fakultetima: omogućilo bi se korištenje studenskih iskaznica za autentifikaciju.
+
+#### Vanjski sustavi i softveri  
+Aplikacija bi koristila sljedeće sustave i softver: 
+* Baza podataka (DMBS): u koju će se pohranjivati svi podaci o studentima, lječnicima, pregledima i rezultatima. 
+* Operativni sustav (OS): aplikacija će biti dostupna na Android, iOS platformama kao i na Windows računalima
+*Web servisi i API-ji: prilikom slanja i primanja podataka i za integraciju s vanjskim sustavima.
+_____
+## 2.2 Funkcije proizvoda
+_____
+## 2.3 Karakteristike korisnika
+_____ 
+## 2.4 Ograničenja 
+_____
+## 2.5 Pretpostavke i ovisnosti 
+_____
+## 2.6 Ostalo 
+_____
 # 3. Funkcionalni zahtjevi 
 ## 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
