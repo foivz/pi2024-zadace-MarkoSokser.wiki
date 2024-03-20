@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva za Softver za osobnu telemedicinu
+
 
                                                                                                                          Kolegij: Programsko inžinjerstvo 
                                                                                                                          Akademska godina: 2023/2024 
