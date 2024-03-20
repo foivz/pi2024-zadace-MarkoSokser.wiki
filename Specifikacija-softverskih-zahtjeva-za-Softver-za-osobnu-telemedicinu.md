@@ -1,9 +1,9 @@
 
-
-                                                                                                                         Kolegij: Programsko inžinjerstvo 
-                                                                                                                         Akademska godina: 2023/2024 
-                                                                                                                         Autor: Marko Sokser 
-                                                                                                                         Datum:20.03.2024.
+ Kolegij: Programsko inžinjerstvo 
+ Akademska godina: 2023/2024 
+ Autor: Marko Sokser                                                                                                                        
+ Datum:20.03.2024.                                                                                                                   
+                                                                                                                        
 
 # 1.Uvod 
 
