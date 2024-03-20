@@ -146,14 +146,14 @@ Aplikacija bi koristila sljedeće sustave i softver:
 
 * Operativni sustav (OS): aplikacija će biti dostupna na Android, iOS platformama kao i na Windows računalima
 
-*Web servisi i API-ji: prilikom slanja i primanja podataka i za integraciju s vanjskim sustavima.
+* Web servisi i API-ji: prilikom slanja i primanja podataka i za integraciju s vanjskim sustavima.
 
 #### Sučelje s hardverom i komunikacijskim tehnologijama 
 Aplikacija "MyDoc" koristit će: 
 
-*Internet: aplikacija će se koristiti internetom za komunikaciji i za slanje i primanje podataka 
+* Internet: aplikacija će se koristiti internetom za komunikaciji i za slanje i primanje podataka 
 
-*Mobilne mreže: aplikacija može koristiti mobilne mreže za komunikaciju i za slanje i primanje podataka
+* Mobilne mreže: aplikacija može koristiti mobilne mreže za komunikaciju i za slanje i primanje podataka
 
 _____
 ## 2.2 Funkcije proizvoda
@@ -194,6 +194,24 @@ Aplikacija "MyDoc" ima sljedeće grupe/uloge korisnika:
 * Administratori će imati potpunu kontrolu nad cijelom aplikacijom. 
 _____ 
 ## 2.4 Ograničenja 
+Razvoj aplikacije "MyDoc" ograničen je sljedećim aspektima: 
+### Zakonski i korporativni propisi i regulative:
+* aplikacija mora biti u skladu sa GDPR propisima o zaštiti privatnosti podataka 
+* aplikacija mora biti u skladu s internim propisima fakulteta 
+* aplikacija mora sadržavati sigurnosne metode autentifikacije i autorizacije 
+
+### Hardverska ograničenja:
+* aplikacija mora biti optimizirana za rad na mobilnim uređajima s ograničenim resursima 
+* aplikacija mora biti optimizirana za rad na deskop računalima 
+
+### Potreba za prilagodbom drugim sustavima:
+* aplikacija mora imati mogućnost integracije s postojećim sustavima fakulteta poput sustava za upravljanje studentima 
+* aplikacija mora imati mogućnost integriranja s elektoničkim sustavom zdravstvenog kartona 
+
+### Sigurnosna kritičnost aplikacije:
+* aplikacija mora obrađivati osjetljive podatke o zdravlju studenata 
+* aplikacija mora biti zaštićena od neovlaštenog pristupa i zlouporabe 
+
 _____
 ## 2.5 Pretpostavke i ovisnosti 
 _____
