@@ -127,6 +127,9 @@ ______
 20. QA - Quality Assurance (Osiguranje kvalitete)
 
 ## 1.4 Reference 
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
+[Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+2. Dokument opisa problemske domene
 ## 1.5 Struktura dokumenta 
 
 # 2.Općeniti Opis
