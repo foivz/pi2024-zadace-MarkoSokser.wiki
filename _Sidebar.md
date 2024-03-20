@@ -1,28 +1,28 @@
 # Sadržaj
-## [Uvod ]
-- 1.1 [ Svrha]
-- 1.2[ Opseg]
-- 1.3 [Definicije, akronimi i skraćenice]
-- 1.4 [Reference ]
-- 1.5[ Struktura dokumenta]
+## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#1uvod)
+- 1.1 [ Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#11-svrha)
+- 1.2[ Opseg](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#12-opseg)
+- 1.3 [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#13-definicije-akronimi-i-skra%C4%87enice)
+- 1.4 [Reference ](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#14-reference)
+- 1.5[ Struktura dokumenta](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#15-struktura-dokumenta)
 
-## [Općeniti opis]
-- 2.1[Perspetkiva proizvoda ]
-- 2.2[Funkcije proizvoda]
-- 2.3[Karakteristike proizvoda]
-- 2.4[Ograničenja]
-- 2.5[Pretpostavke i ovisnosti]
-- 2.6[Ostalo]
+## [Općeniti opis](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#2op%C4%87eniti-opis)
+- 2.1[Perspetkiva proizvoda ](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#21-perspektiva-proizvoda)
+- 2.2[Funkcije proizvoda](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#22-funkcije-proizvoda)
+- 2.3[Karakteristike proizvoda](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#23-karakteristike-korisnika)
+- 2.4[Ograničenja](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#24-ograni%C4%8Denja)
+- 2.5[Pretpostavke i ovisnosti](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#25-pretpostavke-i-ovisnosti)
+- 2.6[Ostalo](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#26-ostalo)
 
-## [Funkcionalni zahtjevi]
-- 3.1[Dinamika realizacije zahtjeva]
+## [Funkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#3-funkcionalni-zahtjevi)
+- 3.1[Dinamika realizacije zahtjeva](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#31dinamika-realizacije-zahtjeva-engl-apportioning-of-requirements)
 
-## [Nefunkcionalni zahtjevi]
-- 4.1[Izgled softvera]
-- 4.2[Izvođenje softvera i okruženja]
-- 4.3[Sigurnsot i privatnost]
+## [Nefunkcionalni zahtjevi](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#4-nefunkcionalni-zahtjevi)
+- 4.1[Izgled softvera](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#41-izgled-softvera)
+- 4.2[Izvođenje softvera i okruženja](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#42-izvo%C4%91enje-softvera-i-okru%C5%BEenje)
+- 4.3[Sigurnsot i privatnost](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#43-sigurnost-i-privatnost)
 
-## [Skice zaslona]
+## [Skice zaslona](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#5-skice-zaslona)
 
 
 
