@@ -143,10 +143,31 @@ Aplikacija "MyDoc" je samostalno softversko rješenje koje ne zahtjeva integraci
 #### Vanjski sustavi i softveri  
 Aplikacija bi koristila sljedeće sustave i softver: 
 * Baza podataka (DMBS): u koju će se pohranjivati svi podaci o studentima, lječnicima, pregledima i rezultatima. 
+
 * Operativni sustav (OS): aplikacija će biti dostupna na Android, iOS platformama kao i na Windows računalima
+
 *Web servisi i API-ji: prilikom slanja i primanja podataka i za integraciju s vanjskim sustavima.
+
+#### Sučelje s hardverom i komunikacijskim tehnologijama 
+Aplikacija "MyDoc" koristit će: 
+
+*Internet: aplikacija će se koristiti internetom za komunikaciji i za slanje i primanje podataka 
+
+*Mobilne mreže: aplikacija može koristiti mobilne mreže za komunikaciju i za slanje i primanje podataka
+
 _____
 ## 2.2 Funkcije proizvoda
+Budući korisnici softverskog rješenja MyDoc očekuju od softvera sljedeće mogućnosti:
+* Pregled i zakazivanje termina
+* Telemedicinski pregledi
+* Mobilno vađenje krvi
+* Pregled rezultata i nalaza
+* Upućivanje na specijalističke preglede
+* Komunikacija s liječnicima
+* Odabir pogodnih paketa sa određenim popustima 
+
+
+
 _____
 ## 2.3 Karakteristike korisnika
 _____ 
