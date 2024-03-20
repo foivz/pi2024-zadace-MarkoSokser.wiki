@@ -1,5 +1,5 @@
 # Sadržaj
-## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
+## [Uvod ](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git.#uvod)
 - [Svrha](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 - [Opseg](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
 - [Definicije, akronimi i skraćenice](https://github.com/foivz/pi2024-zadace-MarkoSokser.wiki.git)
