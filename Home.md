@@ -214,8 +214,23 @@ Razvoj aplikacije "MyDoc" ograničen je sljedećim aspektima:
 
 _____
 ## 2.5 Pretpostavke i ovisnosti 
+Postoji nekoliko pretpostavki i ovisnosti koje mogu utjecati na zahtjeve: 
+
+### Promjene u zakonskim i korporativnim propisima i regulativama: 
+Postoji mogućnost promjene GDPR propisa o zaštiti privatnosti podataka koja bi utjecala na način na koji aplikacija obrađuje i pohranjuje podatke. 
+Također postoji mogućnost promjene u internim propisima fakulteta koji bi također utjecali na funkcionalnost aplikacije. 
+
+### Tehnološka ograničenja: 
+Moguće je da hardverska ogranićenja ne budu dovoljna za sve funkcionalnosti aplikacije, kao i da API-ji s kojima se aplikacija integrira bude nedostupan ili promjenjen. 
+
+### Dostupnost resursa: 
+Postoji mogućnost nedostatka resursa poput financija ili ljudi potrebnih za dovršetak i realizaciju aplikacije unutar zadanih okvira i rokova. 
+
+### Potrebe korisnika: 
+Uvijek postoji mogućnost da se potrebe i želje studenata promjene tokom razvoja aplikacije ili da liječnici ne budu zadovoljni samom funkcionalnošću aplikacije. 
 _____
 ## 2.6 Ostalo 
+Nema potrebe za elaboracijom dodatnih aspekata.
 _____
 # 3. Funkcionalni zahtjevi 
 ## 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
