@@ -45,9 +45,8 @@ Aplikacija "MyDoc", verzija 1.1
 ______ 
 ### Vrsta rješenja: 
 Aplikacija "MyDoc" je potpuno novo i inovativno softversko rješenje. 
-______ 
-### Funkcionalnosti: 
-### Softver će raditi: 
+______  
+### Funkcionalnosti: Softver će raditi 
 1. Korisničko sučelje: omogućuje korisnicima jednostavan pristup aplikaciji, dostupnim uslugama i paketima
 2. Registracija : omogućena registracija putem korisničkog imena i lozinke i potvrdu prijave kako bi se provjerili uneseni podaci 
 3. Prijava:  na temelju podataka za registraciju vrši se prijava u aplikaciju i ulazak u sustav 
@@ -62,7 +61,7 @@ ______
 12. Testiranje: testirati funkcionalnost aplikacije koristeći razne testere, beta verziju aplikacije, kako bi se osiguralo da sve komponente aplikacije rade ispravno
 13. Korisnička podrška: osmisliti sustav korisničke podrške koji će odgovarati na pitanja korisnika ili će se baviti rješavanjem problema nastalih unutar same aplikacije.
 ________
-### Softver neće raditi: 
+### Funkcionalnosti: Softver neće raditi 
 1. Dijagnoza i liječenje složenih bolesti: aplikacija nije dizajnirana za dijagnosticiranje ili liječenje složenih bolesti, za to se korisniku preporučuje da se obrati svom liječniku opće prakse. 
 2. Fizički pregled: aplikacija ne može nadomjestiti  fizičke preglede kod liječnika u svim mogućim scenarijima i slučajevima. 
 3. Izdavanje recepata: prema zakonskim regulativama, recepte za lijekove može izdavati samo ovlašteni liječnik prilikom obavljenog fizičkog pregleda. 
