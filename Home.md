@@ -1,9 +1,9 @@
 # Specifikacija softverskih zahtjeva za Softver za osobnu telemedicinu
 
-                                               #### Kolegij: Programsko inžinjerstvo 
-                                                 #### Akademska godina: 2023/2024 
-                                                 #### Autor: Marko Sokser 
-                                                 #### Datum:20.03.2024.
+                                                                                                                         Kolegij: Programsko inžinjerstvo 
+                                                                                                                         Akademska godina: 2023/2024 
+                                                                                                                         Autor: Marko Sokser 
+                                                                                                                         Datum:20.03.2024.
 
 # 1.Uvod 
 
@@ -69,10 +69,12 @@ ________
 4. Pružanje psihološke skrbi: usluge unutar aplikacije nisu orijentirane na pružanje psihološke skrbi, korisicima koji se suoćavaju sa takvim problemima se preporuča da se obrate psihologu ili psihijatru. 
 5. Savršenstvo: cilj aplikacije je da bude što korisnija i funkcionalnija, ali ne postoji savršeno programsko rješenje, zbog toga postoji mogućnost da se u aplikaciji pojave greške ili smetnje kao i da ne odgovori na sve potrebe i zahtjeve korisnika. 
 ______
-#### Dobrobiti : 
+#### Dobrobiti i unaprijeđenja : 
+Za studente: poboljšani pristup zdravstvenoj skrbi, ušteda vremena i novca, rano otkrivanje i prevencija bolesti, poboljšanja edukacija o zdravlju. 
 
-#### Unaprjeđenja : 
+Za zdravstveni sustav: smanjenje opterećenja preusmjeravanjem pacijenata koji nemaju hitnih problema, poboljšana efikasnost optimizacijom vremena liječnika i resursa, poboljšanja dostupnost zdravstvene skrbi u ruralnim područjima. 
 
+Za osiguravajuća društva: smanjenje troškova zbog ranijih dijagnoza i bržih prevencija bolesti, poboljšana kontrola troškovima zbog praćenja korištenja usluge putem aplikacije, poboljšano zadovoljstvo klijenata pružanjem brže i efikasnije usluge.
 ______
 
 
