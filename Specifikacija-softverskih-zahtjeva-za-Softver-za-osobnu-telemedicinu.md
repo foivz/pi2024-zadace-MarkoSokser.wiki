@@ -250,7 +250,7 @@ Identifikator | FZ-2
 Zahtjev | Sustav će omogućiti uvoz zdravstvenih podataka o registriranim studentima iz datoteke izvezene iz EHR sustava.  
 Obrazloženje | Prilikom uspiješno obavljene registracije i ulaska u sustav potrebno je unijeti veći broj zdravstvenih podataka o svakom registiranom korisniku. S obzirom da se ti podaci već postoje unutar EHR sustava, proceduru unosa podataka je moguće ubrzati uvozom podataka iz EHR sustava. 
 Način provjere | Nakon prevedenog uvoza podataka, svi studenti koji su izvezeni iz EHR sustava trebaju biti trajno zapisani i vidljivi u MyDoc aplikaciji. 
-Prioritet [1-5] | 2
+Prioritet [1-5] | 1
 Izvor |
 
 Identifikator | FZ-3
@@ -266,7 +266,7 @@ Identifikator | FZ-4
 Zahtjev | Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni unutar aplikacije. 
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti liječnike ili specijaliste koji su dostupni unutar aplikacije kako bi mogli odabrati čiju uslugu mogu koristiti. 
 Način provjere | Popis liječnika i specijalista upisanih u sustav treba biti vidljiv studentima. 
-Prioritet [1-5] | 1
+Prioritet [1-5] | 2
 Izvor |
 
 Identifikator | FZ-5
@@ -274,7 +274,7 @@ Identifikator | FZ-5
 Zahtjev | Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije.
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti koji paketi pretplate su dostupni, po kojim cijenama i s kojim mogućnostima, kako bi znali koje su im mogućnosti i pogodnosti dostupne za pojedine pakete usluga. 
 Način provjere | Popis dostupnih paketa treba biti vidljiv studentima. 
-Prioritet [1-5] | 2
+Prioritet [1-5] | 1
 Izvor |
 
 
