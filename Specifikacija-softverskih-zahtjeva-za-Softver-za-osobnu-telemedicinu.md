@@ -131,13 +131,13 @@ ______
 2. Dokument opisa problemske domene
 
 ## 1.5 Struktura dokumenta 
-* U poglavlju 2 MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tegnologijama. Zatim na sažet način opisujemo osnovne funkcije koje ce MyDoc izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+* U poglavlju 2 MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Zatim na sažet način opisujemo osnovne funkcije koje će MyDoc izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
 
-* U poglavlju 3 definiramo funkcionalne zahtjeve za MyDoc na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
+* U poglavlju 3 definiramo funkcionalne zahtjeve za MyDoc na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu s osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
 
 * U poglavlju 4 definiramo nefunkcionalne zahtjeve za MyDoc koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
 
-* U poglavlju 5 vizualiziramo način interakcije korisnika s MyDoc-om na način da skiciramo grafičko korisničko sučelje.
+* U poglavlju 5 vizualiziramo način interakcije korisnika s MyDoc-om tako da skiciramo grafičko korisničko sučelje.
 
 # 2.Općeniti Opis
 ## 2.1 Perspektiva proizvoda 
@@ -244,8 +244,8 @@ _____
 Identifikator | FZ-1
 -|-
 Zahtjev | Sustav će omogućiti pristup samo autentificiranim korisnicima. 
-Obrazloženje | MyDoc mora ograničiti pritup osjetljivim  podacima studenata (osobni medicinski podaci) tako da ih samo ovlaštene osobe ( ovlašteni liječnici i specijalisti) smiju čitati i unositi. 
-Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspiješnom autentifikacijom i omogućiti korisniku daljni rad u sustavu. U slučaju neispravnih korisničkih podataka autentifikacija treba biti neuspiješna i neće biti moguć rad u sustavu. 
+Obrazloženje | MyDoc mora ograničiti pristup osjetljivim  podacima studenata (osobni medicinski podaci) tako da ih samo ovlaštene osobe ( ovlašteni liječnici i specijalisti) smiju čitati i unositi. 
+Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom  autentifikacijom i omogućiti korisniku daljnji rad u sustavu. U slučaju neispravnih korisničkih podataka autentifikacija treba biti neuspješna i neće biti moguć rad u sustavu. 
 Prioritet [1-5] | 1
 Izvor | Registrirani korisnici sustava MyDoc
 
@@ -253,23 +253,23 @@ Izvor | Registrirani korisnici sustava MyDoc
 Identifikator | FZ-2
 -|-
 Zahtjev | Sustav će omogućiti uvoz zdravstvenih podataka o registriranim studentima iz datoteke izvezene iz EHR sustava.  
-Obrazloženje | Prilikom uspiješno obavljene registracije i ulaska u sustav potrebno je unijeti veći broj zdravstvenih podataka o svakom registiranom korisniku. S obzirom da se ti podaci već postoje unutar EHR sustava, proceduru unosa podataka je moguće ubrzati uvozom podataka iz EHR sustava. 
+Obrazloženje | Prilikom uspješno obavljene registracije i ulaska u sustav potrebno je unijeti veći broj zdravstvenih podataka o svakom registriranom korisniku. S obzirom na to da se ti podaci već postoje unutar EHR sustava, proceduru unosa podataka je moguće ubrzati uvozom podataka iz EHR sustava. 
 Način provjere | Nakon prevedenog uvoza podataka, svi studenti koji su izvezeni iz EHR sustava trebaju biti trajno zapisani i vidljivi u MyDoc aplikaciji. 
 Prioritet [1-5] | 1
-Izvor | Registirani liječnici u sustava MyDoc
+Izvor | Registrirani  liječnici u sustava MyDoc
 
 Identifikator | FZ-3
 -|-
 Zahtjev | Sustav će omogućiti ručni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
-Obrazloženje | Prilikom uspiješne autentifikacije u aplikaciju, zdravstveni podaci o studentu se uvoze iz EHR sustava. Međutim, iz različitih razloga može doći do pogrešnog ili nepotpunog uvoza podataka iz EHR sustava, pa je potrebno imati mogućnost ručnog unosa podataka u sustav.
+Obrazloženje | Prilikom uspješne autentifikacije u aplikaciju, zdravstveni podaci o studentu se uvoze iz EHR sustava. Međutim, iz različitih razloga može doći do pogrešnog ili nepotpunog uvoza podataka iz EHR sustava, pa je potrebno imati mogućnost ručnog unosa podataka u sustav.
 Način provjere | Ručno uneseni studenti trebaju biti trajno zapisani i vidljivi u sustavu. 
 Prioritet [1-5] | 2
-Izvor | Registirani liječnici u sustava MyDoc
+Izvor | Registrirani liječnici u sustava MyDoc
 
 Identifikator | FZ-4
 -|-
 Zahtjev | Sustav će omogućiti studentima pregled svojih podataka o zdravlju u aplikaciji. 
-Obrazloženje | Studentima je potrebno omogućiti uvid u svoje podtake o zdravstvenom stanju kako bi mogli pratiti svoje zdravlje i donostiti odluke o svojoj skrbi. 
+Obrazloženje | Studentima je potrebno omogućiti uvid u svoje podatke o zdravstvenom stanju kako bi mogli pratiti svoje zdravlje i donositi odluke o svojoj skrbi. 
 Način provjere | Studenti koji su prijavljeni kao korisnici aplikacije imaju omogućen pregled svoji zdravstvenih podataka. Podaci moraju biti točni i po potrebi se ažuriraju od strane liječnika. 
 Prioritet [1-5] | 1
 Izvor | Registrirani studenti sustava MyDoc
@@ -294,7 +294,7 @@ Izvor | Registrirani studenti sustava MyDoc
 Identifikator | FZ-7
 -|-
 Zahtjev | Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
-Obrazloženje | Prije odabira neke od usluga telemedicime, studenti će imati mogućnost prikaza izvještaja s popisom liječnika čije se usluge najmanje ili najviše koriste kako bi se mogli orijentirati čije usluge su im najpodobnije. Izvještaj može služiti i kao smjernica o tome koje usluge su potrebnije na aplikaciji i one koje nisu toliko potrebne. 
+Obrazloženje | Prije odabira neke od usluga telemedicine, studenti će imati mogućnost prikaza izvještaja s popisom liječnika čije se usluge najmanje ili najviše koriste kako bi se mogli orijentirati čije usluge su im najpodobnije. Izvještaj može služiti i kao smjernica o tome koje usluge su potrebnije na aplikaciji i one koje nisu toliko potrebne. 
 Način provjere | Na popisu moraju biti svi liječnici čije je usluge koristio barem jedna student. Također na popisu ne smije biti niti jedan liječnik kojeg nije posjetio niti jedan student. 
 Prioritet [1-5] | 3
 Izvor | Registrirani studenti sustava MyDoc i osiguravajuća društva 
@@ -302,14 +302,14 @@ Izvor | Registrirani studenti sustava MyDoc i osiguravajuća društva
 Identifikator | FZ-8
 -|-
 Zahtjev | Sustav aplikacije će omogućiti ispis rezultata mjesečnog korištenja aplikacije. Pri tome za svakog korisnika će biti vidljivo koliko je često koristio pojedine usluge, koje liječnike ili specijaliste je posjećivao i koje zdravstvene probleme je najčešće imao. 
-Obrazloženje | Po završetku mjeseca jako je važno za investitore kao i za zdravstvene ustanove da imaju pregled statistike aplikacije. To im omogućava da procjene da li je investiranje i daljni razvoj aplikacije obećavajuć, kao i zdravstvenim ustanovama da imaju pregled podataka o tome s kojim se zdravstvenim problemima najčešće susreću studenti, koja specijalizacija liječnika je najpotrebnija i koliko je liječenje efikasno. 
-Način provjere | Na popisu moraju biti studenti koji su autentificirani korisnici aplikacije i koji su upotrijebili neku od dostupnih usluga barem jednom unutar mjeseca. Na popisu nesmiju biti studenti koji nisu koristili aplikaciju. Svi prikazani podaci i statistike trebaju odgovarati stvarnom stanju. 
+Obrazloženje | Po završetku mjeseca jako je važno za investitore kao i za zdravstvene ustanove da imaju pregled statistike aplikacije. To im omogućava da procjene  je li  investiranje i daljnji razvoj aplikacije obećavajuć, kao i zdravstvenim ustanovama da imaju pregled podataka o tome s kojim se zdravstvenim problemima najčešće susreću studenti, koja specijalizacija liječnika je najpotrebnija i koliko je liječenje efikasno. 
+Način provjere | Na popisu moraju biti studenti koji su autentificirani korisnici aplikacije i koji su upotrijebili neku od dostupnih usluga barem jednom unutar mjeseca. Na popisu ne smiju biti studenti koji nisu koristili aplikaciju. Svi prikazani podaci i statistike trebaju odgovarati stvarnom stanju. 
 Prioritet [1-5] | 4
 Izvor | Osiguravajuća društva i investitori sustava MyDoc
 
 
 ## 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
-### U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. 
+### U inicijalnoj verziji softvera bit će realizirani samo zahtjevi s najvećim prioritetom. 
 To uključuje:
 
 * FZ-1: Sustav će omogućiti pristup samo autentificiranim korisnicima. 
