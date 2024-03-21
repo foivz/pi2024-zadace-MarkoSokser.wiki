@@ -254,6 +254,7 @@ Prioritet [1-5] | 2
 Izvor |
 
 Identifikator | FZ-3
+-|-
 Zahtjev | Sustav će omogućiti rčni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
 Obrazloženje | Prilikom uspiješne autentifikacije u aplikaciju, zdravstveni podaci o studentu se uvoze iz EHR sustava. Međutim, iz različitih razloga može doći do pogrešnog ili nepotpunog uvoza podataka iz EHR sustava, pa je potrebno imati mogućnost ručnog unosa podataka u sustav.
 Način provjere | Ručno uneseni studenti trebaju biti trajno zapisani i vidljivi u sustavu. 
@@ -262,7 +263,7 @@ Izvor |
 
 Identifikator | FZ-4
 -|-
-Zahtjev | Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni. 
+Zahtjev | Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni unutar aplikacije. 
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti liječnike ili specijaliste koji su dostupni unutar aplikacije kako bi mogli odabrati čiju uslugu mogu koristiti. 
 Način provjere | Popis liječnika i specijalista upisanih u sustav treba biti vidljiv studentima. 
 Prioritet [1-5] | 1
@@ -270,7 +271,7 @@ Izvor |
 
 Identifikator | FZ-5
 -|-
-Zahtjev | Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije 
+Zahtjev | Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije.
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti koji paketi pretplate su dostupni, po kojim cijenama i s kojim mogućnostima, kako bi znali koje su im mogućnosti i pogodnosti dostupne za pojedine pakete usluga. 
 Način provjere | Popis dostupnih paketa treba biti vidljiv studentima. 
 Prioritet [1-5] | 2
@@ -279,7 +280,7 @@ Izvor |
 
 Identifikator | FZ-6
 -|-
-Zahtjev |
+Zahtjev | Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
 Obrazloženje | 
 Način provjere | 
 Prioritet [1-5] | 1
@@ -287,7 +288,7 @@ Izvor |
 
 Identifikator | FZ-7
 -|-
-Zahtjev |
+Zahtjev | 
 Obrazloženje | 
 Način provjere | 
 Prioritet [1-5] | 1
@@ -295,10 +296,10 @@ Izvor |
 
 Identifikator | FZ-8
 -|-
-Zahtjev |
-Obrazloženje | 
-Način provjere | 
-Prioritet [1-5] | 1
+Zahtjev | Sustav aplikacije će omogućiti ispis rezultata mjesečnog korištenja aplikacije. Pri tome za svakog korisnika će biti vidljivo koliko je često koristio pojedine usluge, koje liječnike ili specijaliste je posjećivao i koje zdravstvene probleme je najčešće imao. 
+Obrazloženje | Po završetku mjeseca jako je važno za investitore kao i za zdravstvene ustanove da imaju pregled statistike aplikacije. To im omogućava da procjene da li je investiranje i daljni razvoj aplikacije obećavajuć, kao i zdravstvenim ustanovama da imaju pregled podataka o tome s kojim se zdravstvenim problemima najčešće susreću studenti, koja specijalizacija liječnika je najpotrebnija i koliko je liječenje efikasno. 
+Način provjere | Na popisu moraju biti studenti koji su autentificirani korisnici aplikacije i koji su upotrijebili neku od dostupnih usluga barem jednom unutar mjeseca. Na popisu nesmiju biti studenti koji nisu koristili aplikaciju. Svi prikazani podaci i statistike trebaju odgovarati stvarnom stanju. 
+Prioritet [1-5] | 4
 Izvor |
 
 
