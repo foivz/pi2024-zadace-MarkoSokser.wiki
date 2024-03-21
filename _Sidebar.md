@@ -23,6 +23,12 @@
 - 4.3[Sigurnsot i privatnost](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#43-sigurnost-i-privatnost)
 
 ## [Skice zaslona](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#5-skice-zaslona)
+-5.1[Skica zaslona za registraciju u sustav]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#51-skica-zaslona-za-registraciju-u-sustav
+-5.2[Skica zalona za prijavu u sustav]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#52-skica-zalona-za-prijavu-u-sustav
+-5.3[Skica zaslona za odabir dostupnih paketa pretplate]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#53-skica-zaslona-za-odabir-dostupnih-paketa-pretplate
+-5.4[Skica zaslona za pregled osobnih zdravstvenih podataka]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#54-skica-zaslona-za-pregled-osobnih-zdravstvenih-podataka
+-5.5[ Skica zaslona za pregled dostupnih liječnika]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#55-skica-zaslona-za-pregled-dostupnih-lije%C4%8Dnika
+-5.6[Skica zaslona za uvoz zdravstvenih podataka o studentima]https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#56-skica-zaslona-za-uvoz-zdravstvenih-podataka-o-studentima
 
 
 
