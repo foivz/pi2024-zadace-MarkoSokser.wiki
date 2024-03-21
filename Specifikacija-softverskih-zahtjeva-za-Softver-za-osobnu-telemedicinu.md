@@ -233,6 +233,75 @@ _____
 Nema potrebe za elaboracijom dodatnih aspekata.
 _____
 # 3. Funkcionalni zahtjevi 
+
+## Funkcionalni zahtjevi
+
+Identifikator | FZ-1
+-|-
+Zahtjev | Sustav će omogućiti pristup samo autentificiranim korisnicima. 
+Obrazloženje | MyDoc mora ograničiti pritup osjetljivim  podacima studenata (osobni medicinski podaci) tako da ih samo ovlaštene osobe ( ovlašteni liječnici i specijalisti) smiju čitati i unositi. 
+Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspiješnom autentifikacijom i omogućiti korisniku daljni rad u sustavu. U slučaju neispravnih korisničkih podataka autentifikacija treba biti neuspiješna i neće biti moguć rad u sustavu. 
+Prioritet [1-5] | 1
+Izvor |
+
+
+Identifikator | FZ-2
+-|-
+Zahtjev | Sustav će omogućiti uvoz zdravstvenih podataka o registriranim studentima iz datoteke izvezene iz EHR sustava.  
+Obrazloženje | Prilikom uspiješno obavljene registracije i ulaska u sustav potrebno je unijeti veći broj zdravstvenih podataka o svakom registiranom korisniku. S obzirom da se ti podaci već postoje unutar EHR sustava, proceduru unosa podataka je moguće ubrzati uvozom podataka iz EHR sustava. 
+Način provjere | Nakon prevedenog uvoza podataka, svi studenti koji su izvezeni iz EHR sustava trebaju biti trajno zapisani i vidljivi u MyDoc aplikaciji. 
+Prioritet [1-5] | 2
+Izvor |
+
+Identifikator | FZ-3
+Zahtjev | Sustav će omogućiti rčni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
+Obrazloženje | Prilikom uspiješne autentifikacije u aplikaciju, zdravstveni podaci o studentu se uvoze iz EHR sustava. Međutim, iz različitih razloga može doći do pogrešnog ili nepotpunog uvoza podataka iz EHR sustava, pa je potrebno imati mogućnost ručnog unosa podataka u sustav.
+Način provjere | Ručno uneseni studenti trebaju biti trajno zapisani i vidljivi u sustavu. 
+Prioritet [1-5] | 3
+Izvor |
+
+Identifikator | FZ-4
+-|-
+Zahtjev | Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni. 
+Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti liječnike ili specijaliste koji su dostupni unutar aplikacije kako bi mogli odabrati čiju uslugu mogu koristiti. 
+Način provjere | Popis liječnika i specijalista upisanih u sustav treba biti vidljiv studentima. 
+Prioritet [1-5] | 1
+Izvor |
+
+Identifikator | FZ-5
+-|-
+Zahtjev | Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije 
+Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti koji paketi pretplate su dostupni, po kojim cijenama i s kojim mogućnostima, kako bi znali koje su im mogućnosti i pogodnosti dostupne za pojedine pakete usluga. 
+Način provjere | Popis dostupnih paketa treba biti vidljiv studentima. 
+Prioritet [1-5] | 2
+Izvor |
+
+
+Identifikator | FZ-6
+-|-
+Zahtjev |
+Obrazloženje | 
+Način provjere | 
+Prioritet [1-5] | 1
+Izvor |
+
+Identifikator | FZ-7
+-|-
+Zahtjev |
+Obrazloženje | 
+Način provjere | 
+Prioritet [1-5] | 1
+Izvor |
+
+Identifikator | FZ-8
+-|-
+Zahtjev |
+Obrazloženje | 
+Način provjere | 
+Prioritet [1-5] | 1
+Izvor |
+
+
 ## 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 
 # 4. Nefunkcionalni zahtjevi 
