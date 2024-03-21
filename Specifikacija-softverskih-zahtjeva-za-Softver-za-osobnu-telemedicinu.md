@@ -255,10 +255,10 @@ Izvor |
 
 Identifikator | FZ-3
 -|-
-Zahtjev | Sustav će omogućiti rčni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
+Zahtjev | Sustav će omogućiti ručni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
 Obrazloženje | Prilikom uspiješne autentifikacije u aplikaciju, zdravstveni podaci o studentu se uvoze iz EHR sustava. Međutim, iz različitih razloga može doći do pogrešnog ili nepotpunog uvoza podataka iz EHR sustava, pa je potrebno imati mogućnost ručnog unosa podataka u sustav.
 Način provjere | Ručno uneseni studenti trebaju biti trajno zapisani i vidljivi u sustavu. 
-Prioritet [1-5] | 3
+Prioritet [1-5] | 2
 Izvor |
 
 Identifikator | FZ-4
@@ -281,9 +281,9 @@ Izvor |
 Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
-Obrazloženje | 
-Način provjere | 
-Prioritet [1-5] | 1
+Obrazloženje | Prije odabira neke od usluga telemedicime, studenti će imati mogućnost prikaza izvještaja s popisom liječnika čije se usluge najmanje ili najviše koriste kako bi se mogli orijentirati čije usluge su im najpodobnije. Izvještaj može služiti i kao smjernica o tome koje usluge su potrebnije na aplikaciji i one koje nisu toliko potrebne. 
+Način provjere | Na popisu moraju biti svi liječnici čije je usluge koristio barem jedna student. Također na popisu ne smije biti niti jedan liječnik kojeg nije posjetio niti jedan student. 
+Prioritet [1-5] | 3
 Izvor |
 
 Identifikator | FZ-7
