@@ -131,6 +131,13 @@ ______
 2. Dokument opisa problemske domene
 
 ## 1.5 Struktura dokumenta 
+* U poglavlju 2 MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tegnologijama. Zatim na sažet način opisujemo osnovne funkcije koje ce MyDoc izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+
+* U poglavlju 3 definiramo funkcionalne zahtjeve za MyDoc na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
+
+* U poglavlju 4 definiramo nefunkcionalne zahtjeve za MyDoc koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+
+* U poglavlju 5 vizualiziramo način interakcije korisnika s MyDoc-om na način da skiciramo grafičko korisničko sučelje.
 
 # 2.Općeniti Opis
 ## 2.1 Perspektiva proizvoda 
@@ -233,8 +240,6 @@ _____
 Nema potrebe za elaboracijom dodatnih aspekata.
 _____
 # 3. Funkcionalni zahtjevi 
-
-## Funkcionalni zahtjevi
 
 Identifikator | FZ-1
 -|-
