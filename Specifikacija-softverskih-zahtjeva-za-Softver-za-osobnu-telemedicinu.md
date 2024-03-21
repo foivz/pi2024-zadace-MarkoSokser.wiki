@@ -263,13 +263,21 @@ Izvor |
 
 Identifikator | FZ-4
 -|-
+Zahtjev | Sustav će omogućiti studentima pregled svojih podataka o zdravlju u aplikaciji. 
+Obrazloženje | Studentima je potrebno omogućiti uvid u svoje podtake o zdravstvenom stanju kako bi mogli pratiti svoje zdravlje i donostiti odluke o svojoj skrbi. 
+Način provjere | Studenti koji su prijavljeni kao korisnici aplikacije imaju omogućen pregled svoji zdravstvenih podataka. Podaci moraju biti točni i po potrebi se ažuriraju od strane liječnika. 
+Prioritet [1-5] | 1
+Izvor |
+
+Identifikator | FZ-5
+-|-
 Zahtjev | Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni unutar aplikacije. 
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti liječnike ili specijaliste koji su dostupni unutar aplikacije kako bi mogli odabrati čiju uslugu mogu koristiti. 
 Način provjere | Popis liječnika i specijalista upisanih u sustav treba biti vidljiv studentima. 
 Prioritet [1-5] | 2
 Izvor |
 
-Identifikator | FZ-5
+Identifikator | FZ-6
 -|-
 Zahtjev | Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije.
 Obrazloženje | Studenti moraju u svakom trenutku moći vidjeti koji paketi pretplate su dostupni, po kojim cijenama i s kojim mogućnostima, kako bi znali koje su im mogućnosti i pogodnosti dostupne za pojedine pakete usluga. 
@@ -278,20 +286,12 @@ Prioritet [1-5] | 1
 Izvor |
 
 
-Identifikator | FZ-6
+Identifikator | FZ-7
 -|-
 Zahtjev | Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
 Obrazloženje | Prije odabira neke od usluga telemedicime, studenti će imati mogućnost prikaza izvještaja s popisom liječnika čije se usluge najmanje ili najviše koriste kako bi se mogli orijentirati čije usluge su im najpodobnije. Izvještaj može služiti i kao smjernica o tome koje usluge su potrebnije na aplikaciji i one koje nisu toliko potrebne. 
 Način provjere | Na popisu moraju biti svi liječnici čije je usluge koristio barem jedna student. Također na popisu ne smije biti niti jedan liječnik kojeg nije posjetio niti jedan student. 
 Prioritet [1-5] | 3
-Izvor |
-
-Identifikator | FZ-7
--|-
-Zahtjev | 
-Obrazloženje | 
-Način provjere | 
-Prioritet [1-5] | 1
 Izvor |
 
 Identifikator | FZ-8
