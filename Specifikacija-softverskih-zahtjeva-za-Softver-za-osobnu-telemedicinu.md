@@ -51,7 +51,7 @@ ______
 2. Registracija : omogućena registracija putem korisničkog imena i lozinke i potvrdu prijave kako bi se provjerili uneseni podaci 
 3. Prijava:  na temelju podataka za registraciju vrši se prijava u aplikaciju i ulazak u sustav 
 4. Odabir paketa usluga: potreban pregled svih dostupnih usluga i paketa i njihov odabir prema želji
-5. Zakazivanje konzultacija ili pregleda: potrebno omogućiti korisnicima zakazivanje konzultacija ili pregleda s liječnicima, uz sve potrebne informacije oko termina i dostupnih liječnika
+5. Zakazivanje konzultacija ili pregleda: potrebno omogućiti korisnicima zakazivanje konzultacija ili pregleda s liječnicima poput mobilnog vađenja krvi, uz sve potrebne informacije oko termina i dostupnih liječnika
 6. Praćenje zdravstvenog stanja pacijenta: potrebno omogućiti korisnicima praćenje njihovog zdravstvenog stanja, uz prikaz napredovanja ili poboljšanja tog stanja
 7. Praćenje usluga ili paketa: implementirati mogućnost praćenja odabranih paketa, njihovih beneficija kao i vremena trajanja paketa i obavještavanje o njihovom isteku
 8. Integracija mogućnosti sastanaka preko video konferencija: omogućiti neku platformu poput Zooma za konzultacije preko video poziva
@@ -122,6 +122,12 @@ ______
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 2. Dokument opisa problemske domene
+3. Dokument strukturiranje specifikacije zahtjeva
+4. Dokument model praćenja APP
+5. Dokument smjernice za pisanje zahjetva 
+6. Dokument predložak za specifikaciju zahtjeva 
+7. Dokument INCOSE karakteristike zahtjeva 
+
 
 ## 1.5 Struktura dokumenta 
 * U poglavlju 2 MyDoc stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom i komunikacijskim tehnologijama. Zatim na sažet način opisujemo osnovne funkcije koje će MyDoc izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
