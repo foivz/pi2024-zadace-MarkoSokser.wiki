@@ -94,14 +94,11 @@ Evo nekoliko dodatnih primjera pojmova, akronima i skraćenica koje bi se mogle 
 13. Zdravstvena povijest: Povijest pacijentovih bolesti, simptoma, dijagnoza i liječenja.
 14. Prijava (Login): Proces kojim se korisnik identificira i dobiva pristup aplikaciji.
 15. Registracija (Signup): Proces stvaranja novog računa u aplikaciji.
-16. Kalendar: Sustav u aplikaciji "MyDoc" koji organizira termine, podsjetnike i zakazane preglede.
-17. Platforma: Računalni sustav (hardware i operativni sustav) na kojem softver radi.
-18. Profil korisnika: Skup osobnih podataka i postavki koje je korisnik unio u aplikaciju
-19. Pretplata: Model plaćanja gdje korisnik plaća određenu mjesečnu ili godišnju naknadu za pristup određenim skupom usluga ili mogućnosti.
-20. Pop-up obavijest: Mali prozor koji se iznenada pojavljuje na zaslonu korisnika kako bi prenio važne informacije.
-21. Vrijeme odziva: Količina vremena potrebnog da sustav reagira na korisnikov zahtjev.
-22. Upotrebljivost: Mjera koliko je lako koristiti aplikaciju i kako dobro odgovara potrebama korisnika.
-23. Dostupnost: Mjera u kojoj je aplikacija dostupna i funkcionira kako je predviđeno.
+16. Platforma: Računalni sustav (hardware i operativni sustav) na kojem softver radi.
+17. Profil korisnika: Skup osobnih podataka i postavki koje je korisnik unio u aplikaciju
+18. Pretplata: Model plaćanja gdje korisnik plaća određenu mjesečnu ili godišnju naknadu za pristup određenim skupom usluga ili mogućnosti.
+
+
 ______
 ### Akronimi i skraćenice: 
 1. SRS: Software Requirements Specification (Specifikacija softverskih zahtjeva)
@@ -113,17 +110,13 @@ ______
 7. GDPR: General Data Protection Regulation (Opća uredba o zaštiti podataka)
 8. EHR Electronic Health Record (Elektronička zdravstvena dokumentacija)
 9. HIPAA: Health Insurance Portability and Accountability Act (Zakon o prijenosnosti i odgovornosti zdravstvenog osiguranja) 
-10. SMS Short Message Service (Kratke tekstualne poruke)
-11. 2FA Two-Factor Authentication (Dvofaktorska autentikacija)
-12. SSL Secure Sockets Layer (Protokol za sigurnu vezu)
-13. GUI: Graphical User Interface (Grafičko korisničko sučelje)
-14. OS: Operating System (Operativni sustav)
-15. PWA: Progressive Web App (Progresivna web aplikacija)
-16. HTML: Hypertext Markup Language (Programski jezik za označavanje hiperteksta)
-17. HTTP: Hypertext Transfer Protocol (Protokol za prijenos hiperteksta)
-18. SDK - Software Development Kit (Softverski razvojni paket)
-19. CDN - Content Delivery Network (Mreža za isporuku sadržaja)
-20. QA - Quality Assurance (Osiguranje kvalitete)
+10. 2FA Two-Factor Authentication (Dvofaktorska autentikacija)
+11. GUI: Graphical User Interface (Grafičko korisničko sučelje)
+12. OS: Operating System (Operativni sustav)
+13. PWA: Progressive Web App (Progresivna web aplikacija)
+14. HTML: Hypertext Markup Language (Programski jezik za označavanje hiperteksta)
+15. HTTP: Hypertext Transfer Protocol (Protokol za prijenos hiperteksta)
+
 
 ## 1.4 Reference 
 1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
