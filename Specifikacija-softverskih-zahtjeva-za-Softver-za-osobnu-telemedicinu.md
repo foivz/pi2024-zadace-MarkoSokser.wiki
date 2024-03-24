@@ -357,8 +357,7 @@ To uključuje:
 
 ## 5. Skice zaslona 
 ### 5.1. Skica zaslona za registraciju u sustav
-
-![Registracija](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/a0ec3f75-09a8-4a1f-a669-91651a6eac13)
+[![Registracija](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/a0ec3f75-09a8-4a1f-a669-91651a6eac13)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/ee003bd5-a6bd-4798-8013-3264fa37e381)
 
 ### 5.2. Skica zalona za prijavu u sustav 
 ![Prijava](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/fada2ea9-5d4e-45a8-8f42-c32f01b9665e)
