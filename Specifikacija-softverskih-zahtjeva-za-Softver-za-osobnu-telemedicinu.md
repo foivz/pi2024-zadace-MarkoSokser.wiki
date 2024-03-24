@@ -357,23 +357,23 @@ To uključuje:
 
 ## 5. Skice zaslona 
 ### 5.1. Skica zaslona za registraciju u sustav
-[![Registracija](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/a0ec3f75-09a8-4a1f-a669-91651a6eac13)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/ee003bd5-a6bd-4798-8013-3264fa37e381)
+[![Registracija](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/a0ec3f75-09a8-4a1f-a669-91651a6eac13)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/a0ec3f75-09a8-4a1f-a669-91651a6eac13)
 
 ### 5.2. Skica zalona za prijavu u sustav 
-![Prijava](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/fada2ea9-5d4e-45a8-8f42-c32f01b9665e)
+[![Prijava](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/fada2ea9-5d4e-45a8-8f42-c32f01b9665e)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/fada2ea9-5d4e-45a8-8f42-c32f01b9665e)
 
 
 ### 5.3. Skica zaslona za odabir dostupnih paketa pretplate 
-![Paketi](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/ee003bd5-a6bd-4798-8013-3264fa37e381)
+[![Paketi](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/ee003bd5-a6bd-4798-8013-3264fa37e381)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/ee003bd5-a6bd-4798-8013-3264fa37e381)
 
 
 ### 5.4. Skica zaslona za pregled osobnih zdravstvenih podataka 
-![Osobni_podaci](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/2db5d522-6622-4749-8ad6-4345a3dd240b)
+[![Osobni_podaci](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/2db5d522-6622-4749-8ad6-4345a3dd240b)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/2db5d522-6622-4749-8ad6-4345a3dd240b)
 
 
 ### 5.5. Skica zaslona za pregled dostupnih liječnika 
-![Liječnici](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/483fff07-5bb8-445a-8a6e-5abc1b012541)
+[![Liječnici](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/483fff07-5bb8-445a-8a6e-5abc1b012541)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/483fff07-5bb8-445a-8a6e-5abc1b012541)
 
 
 ### 5.6. Skica zaslona za uvoz zdravstvenih podataka o studentima 
-![Uvoz_podataka](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/7a73556c-b6ac-41dd-b374-b79e5f28d0c9)
+[![Uvoz_podataka](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/7a73556c-b6ac-41dd-b374-b79e5f28d0c9)](https://github.com/foivz/pi2024-zadace-MarkoSokser/assets/162346998/7a73556c-b6ac-41dd-b374-b79e5f28d0c9)
