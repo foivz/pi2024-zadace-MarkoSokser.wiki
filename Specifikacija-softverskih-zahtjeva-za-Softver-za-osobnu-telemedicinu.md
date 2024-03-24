@@ -316,22 +316,24 @@ To uključuje:
 
 * FZ-1: Sustav će omogućiti pristup samo autentificiranim korisnicima. 
 
-* FZ-2: Sustav će omogućiti uvoz zdravstvenih podataka o registriranim studentima iz datoteke izvezene iz EHR sustava.  
+* FZ-2: Sustav će omogućiti pristup samo prijavljenim korisnicima. 
 
-* FZ-3: Sustav će omogućiti ručni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
+* FZ-3: Sustav će omogućiti uvoz zdravstvenih podataka o registriranim studentima iz datoteke izvezene iz EHR sustava.  
 
-* FZ-4: Sustav će omogućiti studentima pregled svojih podataka o zdravlju u aplikaciji. 
+* FZ-4: Sustav će omogućiti ručni unos podataka o studentima koji su autentificirani korisnici aplikacije. 
 
-* FZ-5: Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni unutar aplikacije. 
+* FZ-5: Sustav će omogućiti studentima pregled svojih podataka o zdravlju u aplikaciji. 
 
-* FZ-6: Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije.
+* FZ-6: Sustav će omogućiti prikaz dostupnih liječnika ili specijalista koji su dostupni unutar aplikacije. 
+
+* FZ-7: Sustav će omogućiti prikaz dostupnih paketa pretplate koji su mogući unutar aplikacije.
 
 
 ### U narednim verzijama planirana je realizacija ostalih zahtjeva:
 
-* FZ-7:Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
+* FZ-8:Sustav će izraditi izvještaj s popisom liječnika ili specijalista čije se usluge najčešće koriste ili najmanje koriste.
 
-* FZ-8:Sustav aplikacije će omogućiti ispis rezultata mjesečnog korištenja aplikacije. Pri tome za svakog korisnika će biti vidljivo koliko je često koristio pojedine usluge, koje liječnike ili specijaliste je posjećivao i koje zdravstvene probleme je najčešće imao.
+* FZ-9:Sustav aplikacije će omogućiti ispis rezultata mjesečnog korištenja aplikacije. Pri tome za svakog korisnika će biti vidljivo koliko je često koristio pojedine usluge, koje liječnike ili specijaliste je posjećivao i koje zdravstvene probleme je najčešće imao.
 
 # 4. Nefunkcionalni zahtjevi 
 ## 4.1 Izgled softvera 
