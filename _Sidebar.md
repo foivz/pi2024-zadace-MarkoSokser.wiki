@@ -31,6 +31,36 @@
 - 5.6[Skica zaslona za uvoz zdravstvenih podataka o studentima](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/Specifikacija-softverskih-zahtjeva-za-Softver-za-osobnu-telemedicinu#56-skica-zaslona-za-uvoz-zdravstvenih-podataka-o-studentima)
 
 
+# 2.Specifikacija dizajna programskog proizvoda desktop aplikacije "MyDoc"
+## [2.1.Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/2.Specifikacija-dizajna-programskog-proizvoda-desktop-aplikacije-%22MyDoc%22#21opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+
+## [2.2.Specifikacija slučaja korištenja "Prijava u sustav MyDoc" UC1](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/2.Specifikacija-dizajna-programskog-proizvoda-desktop-aplikacije-%22MyDoc%22#21opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+
+## [2.2.1. Detaljna specifikacija UC1]
+
+## [2.2.2. Skica ekrana uključenih u UC1]
+
+## [2.2.3. Dijagram slijeda UC1]
+
+## [2.2.4. Dijagram aktivnosti UC1]
+
+## [2.2.5. Dijagram klasa UC1]
+
+## [2.3.Specifikacija slučaja korištenja "Pregled osobnih zdravstvenih podataka " UC2]
+
+## [2.3.1. Detaljna specifikacija UC2]
+
+## [2.3.2. Skica ekrana uključenih u UC2]
+
+## [2.3.3. Dijagram slijeda UC2]
+
+## [2.3.4. Dijagram aktivnosti UC2]
+
+## [2.3.5. Dijagram klasa UC2]
+
+## [2.4 Kompletan dijagram klasa]
+
+## [2.5 Kompletan model podataka (ERA dijagram)]
 
 
 
