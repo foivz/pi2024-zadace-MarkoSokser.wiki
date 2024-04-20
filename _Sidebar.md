@@ -32,9 +32,9 @@
 
 
 # 2.Specifikacija dizajna programskog proizvoda desktop aplikacije "MyDoc"
-## [2.1.Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/2.Specifikacija-dizajna-programskog-proizvoda-desktop-aplikacije-%22MyDoc%22#21opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+## [2.1.Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/2.Specifikacija-dizajna-programskog-proizvoda-desktop-aplikacije-%22MyDoc%22#22specifikacija-slu%C4%8Daja-kori%C5%A1tenja-prijava-u-sustav-mydoc-uc1)
 
-## [2.2.Specifikacija slučaja korištenja "Prijava u sustav MyDoc" UC1](https://github.com/foivz/pi2024-zadace-MarkoSokser/wiki/2.Specifikacija-dizajna-programskog-proizvoda-desktop-aplikacije-%22MyDoc%22#21opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+## [2.2.Specifikacija slučaja korištenja "Prijava u sustav MyDoc" UC1]
 
 ## [2.2.1. Detaljna specifikacija UC1]
 
